@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road Trip</title>
+
+    <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="container-fluid text-center py-5 text-white bg-success">
+            <div class="row">
+                <div class="col-sm-6 align-content-center">
+                    <h1>Road Trip</h1>
+                    <h3>Write Your Own Adventure!</h3>
+                </div>
+                <div class="col-sm-6 align-content-center">
+                    <img class="img-fluid rounded-3" src="images/road.jpg" alt="twisting road with hills">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="bg-success-subtle">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-sm-8 mx-auto text-center text-white bg-success p-5 rounded-5 formCol">
+                    <h2>Fill In The Blanks:</h2>
+
+                    <form action="javascript: write();">
+
+                        <label class="form-label" for="month">Month in the year:</label>
+                        <input class="form-control" type="text" id="month" name="month"
+                            placeholder="ex. June, August, November">
+
+                        <label class="form-label" for="car">Car brand (not electric):</label>
+                        <input class="form-control" type="text" id="car" name="car" placeholder="ex. Mazda, Ford, Audi">
+
+                        <label class="form-label" for="drink">Drink:</label>
+                        <input class="form-control" type="text" id="drink" name="drink"
+                            placeholder="ex. coffee, root beer, milkshake">
+
+                        <label class="form-label" for="city">City:</label>
+                        <input class="form-control" type="text" id="city" name="city"
+                            placeholder="ex. Edmonton, Las Vegas, Tokyo">
+
+                        <label class="form-label" for="restaurant">Fast food restaurant:</label>
+                        <input class="form-control" type="text" id="restaurant" name="restaurant"
+                            placeholder="ex. McDonald's, Chick Fil A, Subway">
+
+                        <label class="form-label" for="food">Breakfast item:</label>
+                        <input class="form-control" type="text" id="food" name="food"
+                            placeholder="ex. bacon, eggs, hashbrowns">
+
+                        <label class="form-label" for="timeA">Amount of time:</label>
+                        <input class="form-control" type="text" id="timeA" name="timeA"
+                            placeholder="ex. 43 seconds, 8 minutes, 2 hours">
+
+                        <label class="form-label" for="timeB">Specific time of day:</label>
+                        <input class="form-control" type="text" id="timeB" name="timeB"
+                            placeholder="ex. 3:00am, 4:30pm, 11:28pm">
+
+                        <label class="form-label" for="priceA">Price:</label>
+                        <input class="form-control" type="text" id="priceA" name="priceA"
+                            placeholder="ex. $2, $12.25, $199.95">
+
+                        <label class="form-label" for="priceB">Price:</label>
+                        <input class="form-control" type="text" id="priceB" name="priceB"
+                            placeholder="ex. $0.99, $17.50, $2500">
+
+                        <label class="form-label" for="timeC">Specific time of day:</label>
+                        <input class="form-control" type="text" id="timeC" name="timeC"
+                            placeholder="ex. 9:20am, 1:51pm, 10:43pm">
+
+                        <p>Choose a Costco menu item:</p>
+
+                        <input type="radio" id="hot dog" name="costco" value="hot dog">
+                        <label for="hot dog">Hot Dog</label>
+
+                        <input type="radio" id="pizza" name="costco" value="pizza">
+                        <label for="pizza">Pizza</label>
+
+                        <input type="radio" id="poutine" name="costco" value="poutine">
+                        <label for="poutine">Poutine</label>
+
+                        <input type="radio" id="chicken" name="costco" value="chicken">
+                        <label for="chicken">Chicken Strips</label>
+
+                        <input type="radio" id="dccc" name="costco" value="dccc">
+                        <label for="chicken">Double Chunk Chocolate Cookie</label>
+
+                        <div class=" d-grid mt-3">
+                            <button type="submit" class="btn btn-light fw-bold">GO ON A ROAD TRIP</button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="storyOutput" class="bg-success">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-sm-8 mx-auto text-white text-center">
+                    <p>PLACEHOLDER</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reflection" class="bg-success-subtle">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-sm-8 mx-auto text-black text-center">
+                    <h2>Course Reflection</h2>
+                    <p>PLACEHOLDER</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-success">
+        <div class="container-fluid py-5">
+            <div class="row">
+                <div class="col-sm-8 mx-auto text-white text-center">
+                    <h5>Colby Dyck</h5>
+                    <h5>CMM-1163-C01 Scripting for Multimedia & Web, 2026</h5>
+                    <p>Header image taken from Alexandre Moreira on Pexels</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
